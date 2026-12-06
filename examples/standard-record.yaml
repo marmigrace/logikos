@@ -1,0 +1,11 @@
+# Illustrative standards record (sanitised; format may change).
+standard: ai-optional-core
+title: Core capabilities work with AI switched off
+status: proposed
+owner: Architect
+applies_to: [core]
+rule: Every capability has a deterministic path. AI output may propose and explain but never changes a rule result.
+check:
+  type: agent-validated      # deterministic checks are preferred; this one needs judgement
+  outcome: advisory
+  why_not_deterministic: Whether a design really has a non-AI path is a semantic judgement. A reviewer reads the design and a human confirms.
