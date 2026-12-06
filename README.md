@@ -18,17 +18,82 @@ Logikos Nexus is a design and engineering programme for helping architects and d
 
 | Family | Purpose |
 |---|---|
-| **Hub** | Governance, portfolio, value tracking and assurance across the others |
-| **AI** | Grounded, evaluated assistance: agents, skills and workflows, always optional |
-| **Architect** | Architecture as Code: enterprise models, impact analysis, editable generated diagrams |
-| **Data** | Discovery of interfaces, datasets and lineage; data contracts; reconciliation |
+| **Hub** | Governance, portfolio, value tracking, obligations and assurance across the others |
+| **AI** | Grounded, evaluated assistance: knowledge, agents, skills and workflows, always optional |
+| **Architect** | Architecture as Code: enterprise models, impact analysis, scenarios, conformance, editable generated diagrams |
+| **Data** | Discovery of interfaces, datasets and lineage; data contracts; reconciliation; reporting equivalence |
 | **Platform** | Shared engineering, security, release and operations foundations |
 
 Each family is designed to be usable on its own; choosing one never requires buying another.
 
 **Logikos Bank** is a synthetic reference enterprise used to test and demonstrate the families. It is not a product and not a bank: it contains invented data only and makes no regulatory claims.
 
-**First planned increment, Nexus Discover:** read an API description, produce a deterministic integration inventory, link it to an enterprise model and report the impact of a change, with evidence.
+## How it fits together
+
+<p align="center"><img src="assets/nexus-composition.svg" alt="Offerings are bundles of capabilities, which rely on shared foundations; industry packs plug in as declarative content" width="900"></p>
+
+The diagram shows three layers. **Offerings** are what a customer chooses. They bundle **capabilities**, and capabilities rely on **shared foundations**. Industry packs plug in beside them as data, not code.
+
+### Capability catalogue
+
+Twenty-five capabilities, each with one owner and a non-AI path. Five use no AI at all.
+
+| Family | Capabilities |
+|---|---|
+| **Hub** | Portfolio and roadmap · Technology investment and value · Obligation and regulatory intelligence · Risk, approval and assurance records · Transformation management |
+| **AI** | Knowledge intelligence · Agent and workflow engineering · AI governance · AI evaluation · AI cost and value |
+| **Architect** | Enterprise modelling and import · Solution design · Conformance assurance · Dependency and impact analysis · Transition and merger scenarios |
+| **Data** | Integration and data inventory · Contract and drift intelligence · Migration reconciliation · Reporting equivalence · Data governance and quality rules |
+| **Platform** | Software delivery and DevSecOps · Cloud engineering and Infrastructure as Code · Security engineering · Operational assurance · Platform modernisation tooling |
+
+### Shared foundations
+
+Ten mechanisms that capabilities reuse. They are logical boundaries, not separate services or databases.
+
+| Foundation | What it guarantees |
+|---|---|
+| Identity and tenancy | Every call carries tenant and enterprise scope; cross-scope access fails closed |
+| Entitlement | Deterministic answer to "what may this tenant run?" |
+| Evidence | Append-only, digest-bound results and approvals tied to exact revisions |
+| Catalogue | Known capabilities, versions and compatible releases |
+| Policy | Permissions enforced by credentials and boundaries, never by prompt wording |
+| Knowledge | Source and claim records with scoped retrieval, freshness and conflicts |
+| Model access | One controlled port for AI calls, off by default |
+| Enterprise model | Versioned entities and relationships with deterministic compare and impact |
+| Execution | Bounded jobs with limits, retries and idempotency |
+| Observability | Correlated logs, traces and cost signals |
+
+### Composition without forced dependencies
+
+- A capability declares what it **requires** and what it merely **can use**. AI is never required, so everything works with AI switched off.
+- Required links between capabilities are acyclic and checked by a script.
+- When an offering includes a capability, the capability's own required dependencies come with it. A customer never has to buy another family to satisfy a technical dependency.
+- Internal-only capabilities are never sold on their own.
+- Every family has at least one standalone offering built from its own capabilities.
+
+### Industry extension model
+
+Industry knowledge arrives as **packs**, never forks. A pack is versioned, reviewed and pinned by digest, and contains data and declarative rules only: terminology, obligations, reference patterns, workflow definitions, templates and synthetic test fixtures. It contains no executable code.
+
+Nexus has no route to operational-technology or safety-critical systems. That boundary is structural, so packs cannot widen it.
+
+| Sector | Status |
+|---|---|
+| Banking | Synthetic reference scenario (Logikos Bank) |
+| Rail | Minimal synthetic demo scenario |
+| Transport, infrastructure, telecoms, mining, utilities | Research and future opportunities only. Not products. |
+
+## Roadmap order
+
+The order matters more than the dates. Each phase starts only after the previous one is accepted with evidence.
+
+1. **Foundations:** governance, common contract, shared checks and a reproducible delivery path.
+2. **Nexus Discover (first):** read authorised, synthetic API, SQL and lineage artefacts. Produce an interface and dataset inventory, link it to an enterprise model, report the impact of a change, and bundle evidence a reviewer can verify offline. Human-readable reports and editable diagrams come with it.
+3. **Reconciliation and assurance:** independent, deterministic checks of migrated data against expected results, plus architecture conformance.
+4. **Pilot readiness:** reporting equivalence, scenarios, a minimal API and read-only portal, only if customer conversations support it.
+5. **Commercial readiness and enterprise scale:** later, and only when evidence and demand justify it.
+
+Customer conversations come before substantial investment in Discover. Transformation and Assure bundles, broader banking and hosted services are deliberately not built early.
 
 ## Principles
 
@@ -37,7 +102,7 @@ Each family is designed to be usable on its own; choosing one never requires buy
 3. **Evidence before claims.** Results come with the commands, versions and outputs that produced them.
 4. **Human approval gates.** Design acceptance and engineering readiness each need explicit sign-off. Nothing merges or ships automatically.
 5. **Simple and cheap to run.** Managed services over self-hosted; modules over distributed systems.
-6. **Industry neutral.** Industry knowledge arrives as reusable extensions, not forks.
+6. **Industry neutral.** Industry knowledge arrives as reusable packs, not forks.
 
 ## How it is verified
 
