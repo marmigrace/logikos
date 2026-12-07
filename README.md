@@ -4,6 +4,8 @@
 
 **Know what you have, see what a change will break, and prove it.**
 
+An AI-native platform for enterprise architecture, data and engineering, where every result that matters is checked by code you can trust.
+
 Big technology changes go wrong when nobody can say what is connected to what. Architecture documents go stale. Data moves between systems and nobody can show it arrived intact. Decisions and the engineering work behind them drift apart.
 
 Logikos Nexus is my attempt to fix that. It keeps architecture, data and engineering decisions in a form that software can check and people can review, so you can trace a change from the business reason to the code and the evidence.
@@ -23,7 +25,7 @@ Nexus has five product families. Each one works on its own, so you only take wha
 | Family | In a word | What it does |
 |---|---|---|
 | **Hub** | Govern | Portfolio, value, obligations and assurance across everything else |
-| **AI** | Understand | Grounded, measured AI help with knowledge and workflows. Always optional |
+| **AI** | Understand | The heart of Nexus: grounded knowledge, agents and orchestration, measured and swappable |
 | **Architect** | Design | Architecture as code: models, impact analysis, scenarios and editable diagrams |
 | **Data** | Connect | Finds interfaces, datasets and lineage. Checks data contracts and migrations |
 | **Platform** | Build | Shared engineering, security, release and operations foundations |
@@ -66,7 +68,7 @@ You choose an **offering**. An offering bundles **capabilities**. Capabilities r
 
 ### The 25 capabilities
 
-Each has one owner and works without AI. Five use no AI at all.
+Each has one owner and a deterministic baseline that decides mandatory outcomes. AI works on top of that baseline. Five capabilities need no AI at all.
 
 | Family | Capabilities |
 |---|---|
@@ -88,14 +90,14 @@ These are common mechanisms, not products or separate services.
 | Catalogue | Which capabilities exist, and which versions work together |
 | Policy | Permissions come from credentials and boundaries, never from how a prompt is worded |
 | Knowledge | Sources and claims recorded, with freshness and conflicts shown |
-| Model access | One controlled way to call an AI model. Off by default |
+| Model access | One controlled, swappable way to call an AI model, with routing, budgets and usage tracking |
 | Enterprise model | Versioned entities and relationships that can be compared and traced |
 | Execution | Bounded jobs with limits, retries and safe re-runs |
 | Observability | Logs, traces and cost signals that line up |
 
 ### Buying one thing doesn't force you to buy another
 
-- A capability says what it needs and what it can merely use. AI is never needed, so everything works with AI switched off.
+- A capability says what it needs and what it can merely use. AI sits on top of the deterministic baseline, so pass and fail results never rest on a model being right.
 - Dependencies between capabilities never loop back on themselves, and a script checks that.
 - If an offering includes a capability, that capability's own needs come with it. You never have to buy another family just to make something run.
 - Every family has at least one offering that stands alone.
@@ -112,7 +114,7 @@ Families combine like building blocks. **Nexus Discover** is the candidate first
 | Nexus Modernise | Architect, Data, Platform, Hub |
 | Nexus Enterprise | All five families |
 
-AI can strengthen any of these without becoming something you must have.
+AI agents, knowledge and orchestration run through all of these, arriving in stages on top of a deterministic baseline.
 
 ### One core, many industries
 
@@ -138,20 +140,20 @@ Discover answers one question before a big change: *what do we actually have, an
 4. It shows what a proposed change would affect.
 5. It bundles the evidence so a reviewer can check it offline.
 
-It starts as a command-line tool that produces readable reports and editable diagrams. A hosted service comes later, if at all. Before I invest heavily, I want to talk to people who live with this problem.
+It starts as a command-line tool that produces readable reports and editable diagrams. AI features arrive in stages on top of that deterministic baseline, once each has evidence it works. A hosted service comes later, if at all. Before I invest heavily, I want to talk to people who live with this problem.
 
 After Discover come reconciliation and assurance checks, then pilot-readiness work, and only later anything bigger. The order matters more than the dates.
 
 ## How I work
 
-1. **Plain code first.** If a script, schema or rule does the job reliably, I use it. AI can suggest and explain. It never changes a pass or fail result.
-2. **AI is optional.** Every capability has a path that works with AI turned off.
+1. **Plain code decides, AI does the heavy lifting.** If a script, schema or rule does a job reliably, I use it. AI proposes, explains and orchestrates. It never changes a pass or fail result.
+2. **AI at the heart, results on solid ground.** AI drives understanding, drafting and orchestration. Mandatory results are checked by deterministic code, so they never depend on a model being available or correct.
 3. **Evidence, not assertions.** Results come with the commands, versions and outputs that produced them.
 4. **People sign off.** Nothing is accepted, merged or shipped automatically. A named person decides.
 5. **Simple and cheap to run.** Managed services over self-hosted. Modules over a swarm of services.
 6. **Industry neutral.** Industry knowledge arrives as packs, not forks.
 7. **Everything as code, where it helps.** Architecture, policies, contracts and tests live in version control.
-8. **Open standards and swappable parts.** AI models, cloud providers and adapters can be replaced.
+8. **Open standards and swappable parts.** AI models, cloud providers and adapters can be swapped.
 9. **Accountable people.** AI assists decisions. It doesn't replace the person responsible.
 
 ## How it's checked
