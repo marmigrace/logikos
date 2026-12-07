@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" role="img" aria-labelledby="t d">
+  <title id="t">How Nexus composes</title>
+  <desc id="d">Offerings are bundles of capabilities. Capabilities rely on shared foundations. Industry packs add declarative content and plug into the foundations and capabilities.</desc>
+  <style>
+    text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#1b2733}
+    .h{font-size:15px;font-weight:700}.s{font-size:12px;fill:#4a5b6b}.l{font-size:11px;fill:#4a5b6b;font-style:italic}
+  </style>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b6a8f"/></marker></defs>
+  <rect width="960" height="470" rx="14" fill="#f3f7fa"/>
+  <rect x="40" y="24" width="650" height="92" rx="10" fill="#fff" stroke="#2b6a8f" stroke-width="1.5"/>
+  <text x="58" y="50" class="h">Offerings: what a customer chooses</text>
+  <text x="58" y="72" class="s">Bundles of capabilities, such as Discover, reconciliation, assurance.</text>
+  <text x="58" y="92" class="s">Every family has a standalone offering. Required dependencies come included.</text>
+  <rect x="40" y="156" width="650" height="116" rx="10" fill="#e3eef5" stroke="#2b6a8f" stroke-width="1.5"/>
+  <text x="58" y="182" class="h">Capabilities: 25 across the five families</text>
+  <text x="58" y="204" class="s">Hub: 5   AI: 5   Architect: 5   Data: 5   Platform: 5</text>
+  <text x="58" y="226" class="s">Each has one owner, typed operations and a non-AI path.</text>
+  <text x="58" y="246" class="s">Required links between capabilities never form a cycle.</text>
+  <rect x="40" y="312" width="650" height="132" rx="10" fill="#fff" stroke="#2b6a8f" stroke-width="1.5"/>
+  <text x="58" y="338" class="h">Shared foundations: 10 mechanisms, not products</text>
+  <text x="58" y="362" class="s">Tenancy · Entitlement · Evidence · Catalogue · Policy</text>
+  <text x="58" y="384" class="s">Knowledge · Model access (off by default) · Enterprise model</text>
+  <text x="58" y="406" class="s">Execution · Observability</text>
+  <text x="58" y="428" class="s">Logical boundaries only: not separate services or databases.</text>
+  <rect x="730" y="156" width="190" height="288" rx="10" fill="#fff" stroke="#8a97a3" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="746" y="182" class="h">Industry packs</text>
+  <text x="746" y="206" class="s">Data and declarative</text><text x="746" y="224" class="s">rules only. No code.</text>
+  <text x="746" y="250" class="s">Versioned, reviewed and</text><text x="746" y="268" class="s">pinned by digest.</text>
+  <text x="746" y="294" class="s">Banking: synthetic</text><text x="746" y="312" class="s">reference.</text>
+  <text x="746" y="338" class="s">Rail: minimal synthetic</text><text x="746" y="356" class="s">demo.</text>
+  <text x="746" y="382" class="s">Other sectors: research</text><text x="746" y="400" class="s">only.</text>
+  <path d="M365 156 V118" stroke="#2b6a8f" stroke-width="1.5" marker-end="url(#a)" fill="none"/>
+  <text x="375" y="140" class="l">bundled into</text>
+  <path d="M365 312 V274" stroke="#2b6a8f" stroke-width="1.5" marker-end="url(#a)" fill="none"/>
+  <text x="375" y="296" class="l">rely on</text>
+  <path d="M730 300 H692" stroke="#8a97a3" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)" fill="none"/>
+  <text x="722" y="290" text-anchor="end" class="l" style="font-size:10px">plug in</text>
+</svg>
