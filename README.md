@@ -177,7 +177,7 @@ After Discover come reconciliation and assurance checks, then pilot-readiness wo
 
 ## Talk to me
 
-I'd like a few conversations with architects and data and delivery leads about how you handle this today. Open an issue here titled **"Conversation"** with a line about your situation. Feedback works the same way.
+I'd like a few conversations with architects and data and delivery leads about how you handle this today. Open an issue here titled **"Conversation"** with a line about your situation. Feedback works the same way. You can also find me on [LinkedIn](https://www.linkedin.com/in/marmirichardson/).
 
 ## Licence and contributions
 
