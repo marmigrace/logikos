@@ -2,9 +2,11 @@
 
 # Logikos Nexus
 
+*Build what you need. Connect what you have. Transform with confidence.*
+
 **Architecture and delivery you can verify, with AI as an optional extra rather than a dependency.**
 
-Logikos Nexus is a design and engineering programme for helping architects and delivery teams keep architecture, data and platform decisions consistent, evidenced and reviewable. It is aimed at small teams who need a clear answer to *"what do we have, what does it connect to, and what changes if we alter it?"*
+Logikos Nexus is a modular design and engineering programme that aims to connect enterprise decisions to engineering outcomes, with traceability from business intent through to implementation and evidence. It helps architects and delivery teams keep architecture, data and platform decisions consistent, evidenced and reviewable. It is aimed at small teams who need a clear answer to *"what do we have, what does it connect to, and what changes if we alter it?"*
 
 > **Status: design stage.** Nothing here is released, sold or offered as a service. This repository is a showcase of the approach, run by one founder.
 
@@ -16,17 +18,45 @@ Logikos Nexus is a design and engineering programme for helping architects and d
 
 ## What Nexus is
 
-| Family | Purpose |
-|---|---|
-| **Hub** | Governance, portfolio, value tracking, obligations and assurance across the others |
-| **AI** | Grounded, evaluated assistance: knowledge, agents, skills and workflows, always optional |
-| **Architect** | Architecture as Code: enterprise models, impact analysis, scenarios, conformance, editable generated diagrams |
-| **Data** | Discovery of interfaces, datasets and lineage; data contracts; reconciliation; reporting equivalence |
-| **Platform** | Shared engineering, security, release and operations foundations |
+| Family | In a word | Purpose |
+|---|---|---|
+| **Hub** | Govern | Governance, portfolio, value tracking, obligations and assurance across the others |
+| **AI** | Understand | Grounded, evaluated assistance: knowledge, agents, skills and workflows, always optional |
+| **Architect** | Design | Architecture as Code: enterprise models, impact analysis, scenarios, conformance, editable generated diagrams |
+| **Data** | Connect | Discovery of interfaces, datasets and lineage; data contracts; reconciliation; reporting equivalence |
+| **Platform** | Build | Shared engineering, security, release and operations foundations |
 
 Each family is designed to be usable on its own; choosing one never requires buying another.
 
 **Logikos Bank** is a synthetic reference enterprise used to test and demonstrate the families. It is not a product and not a bank: it contains invented data only and makes no regulatory claims.
+
+## Problems it addresses
+
+| Enterprise problem | Intended outcome |
+|---|---|
+| Fragmented enterprise knowledge | Connected, searchable and governed knowledge |
+| Architecture documents going out of date | Version-controlled, machine-readable architecture |
+| Manual governance and approvals | Policy-driven assurance with verifiable evidence |
+| Business and technology decisions that drift apart | Traceability from business intent to engineering |
+| Legacy systems and technical debt | Evidence-driven modernisation planning |
+| Poor understanding of system dependencies | Discovery and impact analysis |
+| Uncontrolled AI adoption | Governed, measurable and replaceable AI capabilities |
+| Data migration complexity | Mapping, reconciliation and quality validation |
+| Inconsistent engineering practices | Reusable patterns and automated controls |
+| Limited visibility of transformation value | Measurable outcomes linked to investment |
+
+These are design intentions, not delivered results.
+
+## What Nexus is not
+
+| Not intended to be | Instead |
+|---|---|
+| Another general-purpose AI chatbot | Governed enterprise intelligence |
+| Another generic architecture repository | Executable architecture with engineering traceability |
+| A replacement for all enterprise applications | A layer that connects the ones you already have |
+| A cloud provider | A portable engineering platform |
+| A replacement for established data platforms | Discovery, integration and assurance around them |
+| A collection of prompts and AI skills | An engineered, tested and supportable product |
 
 ## How it fits together
 
@@ -71,9 +101,23 @@ Ten mechanisms that capabilities reuse. They are logical boundaries, not separat
 - Internal-only capabilities are never sold on their own.
 - Every family has at least one standalone offering built from its own capabilities.
 
+### Illustrative compositions
+
+Families combine like building blocks into different offerings. **Nexus Discover** is the candidate first offering: Data inventory, Architect model and impact analysis, and Hub assurance. The others below are **illustrative only. They are not committed, not scheduled and not planned for build yet.**
+
+| Illustrative offering | Built from |
+|---|---|
+| Nexus Discover (candidate first offering) | Data, Architect, Hub |
+| Nexus Architecture | Architect, Hub |
+| Nexus AI Governance | AI, Hub |
+| Nexus Modernise | Architect, Data, Platform, Hub |
+| Nexus Enterprise | All five families |
+
+AI can augment any of these without becoming a required dependency.
+
 ### Industry extension model
 
-Industry knowledge arrives as **packs**, never forks. A pack is versioned, reviewed and pinned by digest, and contains data and declarative rules only: terminology, obligations, reference patterns, workflow definitions, templates and synthetic test fixtures. It contains no executable code.
+One common core, with industry specialisation as configurable extensions rather than separate platforms. Industry knowledge arrives as **packs**, never forks. A pack is versioned, reviewed and pinned by digest, and contains data and declarative rules only: terminology, models, obligations, reference patterns, workflow definitions, templates and synthetic test fixtures. It contains no executable code.
 
 Nexus has no route to operational-technology or safety-critical systems. That boundary is structural, so packs cannot widen it.
 
@@ -103,6 +147,9 @@ Customer conversations come before substantial investment in Discover. Transform
 4. **Human approval gates.** Design acceptance and engineering readiness each need explicit sign-off. Nothing merges or ships automatically.
 5. **Simple and cheap to run.** Managed services over self-hosted; modules over distributed systems.
 6. **Industry neutral.** Industry knowledge arrives as reusable packs, not forks.
+7. **Everything as code where practical.** Architecture, policies, contracts and tests are version-controlled.
+8. **Open standards and replaceable parts.** Prefer established specifications; AI models, cloud providers and adapters stay swappable.
+9. **Human accountability.** AI assists decisions; it does not replace the accountable person.
 
 ## How it is verified
 
