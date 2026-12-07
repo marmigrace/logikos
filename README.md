@@ -121,6 +121,8 @@ One common core, with industry specialisation as configurable extensions rather 
 
 Nexus has no route to operational-technology or safety-critical systems. That boundary is structural, so packs cannot widen it.
 
+<p align="center"><img src="assets/nexus-industries.svg" alt="Nexus Core with industry extensions: banking and rail as synthetic reference scenarios, other sectors research only" width="900"></p>
+
 | Sector | Status |
 |---|---|
 | Banking | Synthetic reference scenario (Logikos Bank) |
