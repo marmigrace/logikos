@@ -1,67 +1,182 @@
-<p align="center"><img src="assets/nexus-overview.svg" alt="Logikos Nexus: five product families with Hub across them, and a synthetic Bank as a reference" width="900"></p>
+<p align="center"><img src="assets/nexus-overview.svg" alt="Logikos Nexus: five product families, Hub (govern), AI (understand), Architect (design), Data (connect) and Platform (build)" width="900"></p>
 
 # Logikos Nexus
 
-**Architecture and delivery you can verify, with AI as an optional extra rather than a dependency.**
+**Know what you have, see what a change will break, and prove it.**
 
-Logikos Nexus is a design and engineering programme for helping architects and delivery teams keep architecture, data and platform decisions consistent, evidenced and reviewable. It is aimed at small teams who need a clear answer to *"what do we have, what does it connect to, and what changes if we alter it?"*
+Big technology changes go wrong when nobody can say what is connected to what. Architecture documents go stale. Data moves between systems and nobody can show it arrived intact. Decisions and the engineering work behind them drift apart.
 
-> **Status: design stage.** Nothing here is released, sold or offered as a service. This repository is a showcase of the approach, run by one founder.
+Logikos Nexus is my attempt to fix that. It keeps architecture, data and engineering decisions in a form that software can check and people can review, so you can trace a change from the business reason to the code and the evidence.
 
-## Who it helps
+> **Where this stands:** design stage. Nothing is released or for sale. This repository shows the approach, and I'm building it on my own.
 
-- **Architects** who maintain models, diagrams and decisions that drift out of date.
-- **Data and integration teams** who need an inventory of interfaces and lineage they can trust.
-- **Delivery leads** who want each change tied to a requirement, a design, evidence and a human approval.
+## Who it's for
 
-## What Nexus is
+- **Architects** whose models and diagrams fall out of date.
+- **Data and integration teams** who need a trustworthy list of interfaces and data flows.
+- **Delivery leads** who want every change tied to a reason, a design, evidence and a named approver.
 
-| Family | Purpose |
+## What it looks like
+
+Nexus has five product families. Each one works on its own, so you only take what you need.
+
+| Family | In a word | What it does |
+|---|---|---|
+| **Hub** | Govern | Portfolio, value, obligations and assurance across everything else |
+| **AI** | Understand | Grounded, measured AI help with knowledge and workflows. Always optional |
+| **Architect** | Design | Architecture as code: models, impact analysis, scenarios and editable diagrams |
+| **Data** | Connect | Finds interfaces, datasets and lineage. Checks data contracts and migrations |
+| **Platform** | Build | Shared engineering, security, release and operations foundations |
+
+**Logikos Bank** is a made-up bank used to test and demonstrate all of this. It uses invented data only. It is not a product, and it makes no claims about real banking or regulation.
+
+## The problems it goes after
+
+| The problem | What Nexus aims to give you |
 |---|---|
-| **Hub** | Governance, portfolio, value tracking and assurance across the others |
-| **AI** | Grounded, evaluated assistance: agents, skills and workflows, always optional |
-| **Architect** | Architecture as Code: enterprise models, impact analysis, editable generated diagrams |
-| **Data** | Discovery of interfaces, datasets and lineage; data contracts; reconciliation |
-| **Platform** | Shared engineering, security, release and operations foundations |
+| Knowledge scattered across teams | Knowledge that is connected, searchable and governed |
+| Architecture documents that go out of date | Architecture kept as versioned, machine-readable files |
+| Manual approvals and governance | Policy checks with evidence anyone can verify |
+| Business and technology decisions that drift apart | A trace from business intent to engineering work |
+| Old systems and technical debt | Modernisation plans based on evidence |
+| Not knowing what depends on what | Discovery and impact analysis |
+| AI use nobody controls | AI that is governed, measured and replaceable |
+| Risky data migrations | Mapping, reconciliation and quality checks |
+| Engineering done differently in every team | Reusable patterns and automated checks |
+| Unclear value from transformation spend | Outcomes linked to the investment behind them |
 
-Each family is designed to be usable on its own; choosing one never requires buying another.
+These are goals, not results I've delivered yet.
 
-**Logikos Bank** is a synthetic reference enterprise used to test and demonstrate the families. It is not a product and not a bank: it contains invented data only and makes no regulatory claims.
+## What it is not
 
-**First planned increment, Nexus Discover:** read an API description, produce a deterministic integration inventory, link it to an enterprise model and report the impact of a change, with evidence.
+| Nexus is not | It is |
+|---|---|
+| Another general-purpose AI chatbot | Governed intelligence for the enterprise |
+| Another place to store architecture documents | Architecture you can run checks against |
+| A replacement for your applications | A layer that connects the ones you have |
+| A cloud provider | An engineering platform that stays portable |
+| A replacement for your data platform | Discovery, integration and assurance around it |
+| A pile of prompts | A tested product someone can support |
 
-## Principles
+## How the pieces fit
 
-1. **Deterministic first.** If a script, schema or rule does the job reliably, use it. AI may propose and explain; it never changes a rule result.
-2. **AI optional.** Every capability has a non-AI path and works with AI switched off.
-3. **Evidence before claims.** Results come with the commands, versions and outputs that produced them.
-4. **Human approval gates.** Design acceptance and engineering readiness each need explicit sign-off. Nothing merges or ships automatically.
-5. **Simple and cheap to run.** Managed services over self-hosted; modules over distributed systems.
-6. **Industry neutral.** Industry knowledge arrives as reusable extensions, not forks.
+<p align="center"><img src="assets/nexus-composition.svg" alt="Offerings are bundles of capabilities, which rely on shared foundations; industry packs plug in as declarative content" width="900"></p>
 
-## How it is verified
+You choose an **offering**. An offering bundles **capabilities**. Capabilities rely on a small set of **shared foundations**. Industry knowledge plugs in alongside as data, not code.
 
-- Standards are written as small machine-readable records and checked by scripts where a check can be deterministic; where it cannot, the record says so and a person decides.
-- Financial and reconciliation outcomes are meant to be judged deterministically against independently established expected results.
-- Simulated reviewers are not treated as independent assurance; the actual reviewer and its limits are recorded.
+### The 25 capabilities
+
+Each has one owner and works without AI. Five use no AI at all.
+
+| Family | Capabilities |
+|---|---|
+| **Hub** | Portfolio and roadmap · Investment and value · Obligations and regulation · Risk, approval and assurance records · Transformation management |
+| **AI** | Knowledge · Agents and workflows · AI governance · AI evaluation · AI cost and value |
+| **Architect** | Enterprise modelling · Solution design · Conformance checks · Dependency and impact analysis · Transition and merger scenarios |
+| **Data** | Interface and data inventory · Contract and drift checks · Migration reconciliation · Reporting equivalence · Data quality rules |
+| **Platform** | Delivery and DevSecOps · Cloud engineering as code · Security engineering · Operational assurance · Modernisation tooling |
+
+### Ten shared foundations
+
+These are common mechanisms, not products or separate services.
+
+| Foundation | What it guarantees |
+|---|---|
+| Identity and tenancy | Every request carries who and which customer it is for. Crossing that line is refused |
+| Entitlement | A clear answer to "what may this customer run?" |
+| Evidence | Results and approvals are recorded, tamper-evident and tied to exact versions |
+| Catalogue | Which capabilities exist, and which versions work together |
+| Policy | Permissions come from credentials and boundaries, never from how a prompt is worded |
+| Knowledge | Sources and claims recorded, with freshness and conflicts shown |
+| Model access | One controlled way to call an AI model. Off by default |
+| Enterprise model | Versioned entities and relationships that can be compared and traced |
+| Execution | Bounded jobs with limits, retries and safe re-runs |
+| Observability | Logs, traces and cost signals that line up |
+
+### Buying one thing doesn't force you to buy another
+
+- A capability says what it needs and what it can merely use. AI is never needed, so everything works with AI switched off.
+- Dependencies between capabilities never loop back on themselves, and a script checks that.
+- If an offering includes a capability, that capability's own needs come with it. You never have to buy another family just to make something run.
+- Every family has at least one offering that stands alone.
+
+### Example offerings
+
+Families combine like building blocks. **Nexus Discover** is the candidate first offering: Data inventory, Architect modelling and impact analysis, and Hub assurance. The rest are **ideas only. They aren't committed or scheduled, and I'm not building them yet.**
+
+| Offering (illustrative) | Built from |
+|---|---|
+| Nexus Discover (candidate first offering) | Data, Architect, Hub |
+| Nexus Architecture | Architect, Hub |
+| Nexus AI Governance | AI, Hub |
+| Nexus Modernise | Architect, Data, Platform, Hub |
+| Nexus Enterprise | All five families |
+
+AI can strengthen any of these without becoming something you must have.
+
+### One core, many industries
+
+There is one common core. Each industry adds a **pack**: its own terminology, obligations, reference patterns, workflows, templates and test scenarios. A pack is reviewed, versioned and contains data and rules only, with no executable code. Nexus doesn't fork into a separate product per industry.
+
+<p align="center"><img src="assets/nexus-industries.svg" alt="Nexus Core with industry extensions: banking and rail as synthetic reference scenarios, other sectors research only" width="900"></p>
+
+| Sector | Where it stands |
+|---|---|
+| Banking | Synthetic reference scenario (Logikos Bank) |
+| Rail | Small synthetic demo |
+| Transport, infrastructure, telecoms, mining, utilities | Research and future possibilities. Not products |
+
+Nexus has no connection to operational or safety-critical systems, and packs can't add one.
+
+## Where I'd start: Nexus Discover
+
+Discover answers one question before a big change: *what do we actually have, and what will this touch?*
+
+1. You give it exported files from your own systems: API descriptions, database definitions and data lineage.
+2. It builds a list of interfaces and datasets.
+3. It links that list to a model of your enterprise.
+4. It shows what a proposed change would affect.
+5. It bundles the evidence so a reviewer can check it offline.
+
+It starts as a command-line tool that produces readable reports and editable diagrams. A hosted service comes later, if at all. Before I invest heavily, I want to talk to people who live with this problem.
+
+After Discover come reconciliation and assurance checks, then pilot-readiness work, and only later anything bigger. The order matters more than the dates.
+
+## How I work
+
+1. **Plain code first.** If a script, schema or rule does the job reliably, I use it. AI can suggest and explain. It never changes a pass or fail result.
+2. **AI is optional.** Every capability has a path that works with AI turned off.
+3. **Evidence, not assertions.** Results come with the commands, versions and outputs that produced them.
+4. **People sign off.** Nothing is accepted, merged or shipped automatically. A named person decides.
+5. **Simple and cheap to run.** Managed services over self-hosted. Modules over a swarm of services.
+6. **Industry neutral.** Industry knowledge arrives as packs, not forks.
+7. **Everything as code, where it helps.** Architecture, policies, contracts and tests live in version control.
+8. **Open standards and swappable parts.** AI models, cloud providers and adapters can be replaced.
+9. **Accountable people.** AI assists decisions. It doesn't replace the person responsible.
+
+## How it's checked
+
+- Standards are written as small, structured records. A script checks the ones that can be checked automatically. For the rest, the record says so and a person decides.
+- Money and reconciliation results are meant to be judged by code against expected answers set independently.
+- Where an AI reviewed something, I note which one and what it can't tell me. That isn't independent assurance.
 
 ## Examples
 
-- [Standards record](examples/standard-record.yaml): a sanitised, illustrative example. The format may change.
-- [Synthetic Bank scenario](examples/bank-scenario.md): tracing the impact of a payments API change, with invented data.
+- [A standards record](examples/standard-record.yaml): sanitised and illustrative. The format may change.
+- [A made-up Bank scenario](examples/bank-scenario.md): tracing what a payments API change would touch, using invented data.
 
-## Limitations
+## Honest limits
 
-- Design stage: no released product, no production use, no customers.
-- One founder, so capacity is limited and scope is deliberately small.
-- No independent accounting or security assurance has been obtained.
-- Market demand, pricing and willingness to pay are untested; discovery conversations come first.
-- Cloud-neutral by design, with Azure planned first. Nothing is deployed.
+- It's early. There is no released product, no production use and no customers.
+- I'm one person, so the scope is deliberately small.
+- Nobody independent has reviewed the security or accounting aspects yet.
+- I don't yet know how much demand there is, so conversations come first.
+- Azure is the first planned home, with other clouds in mind. Nothing is deployed.
 
-## Get involved
+## Talk to me
 
-I would like a few conversations with architects and data and delivery leads about how they handle this today. Open an issue titled **"Conversation"** with a line about your context, or leave feedback the same way.
+I'd like a few conversations with architects and data and delivery leads about how you handle this today. Open an issue here titled **"Conversation"** with a line about your situation. Feedback works the same way.
 
 ## Licence and contributions
 
-No licence has been chosen yet, so all rights are reserved. Contributions are not being accepted yet.
+I haven't chosen a licence yet, so all rights are reserved for now. I'm not taking contributions yet.
