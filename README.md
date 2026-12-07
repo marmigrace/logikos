@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/nexus-overview.svg" alt="Logikos Nexus: five product families with Hub across them, and a synthetic Bank as a reference" width="900"></p>
+<p align="center"><img src="assets/nexus-overview.svg" alt="Logikos Nexus: five product families, Hub (govern), AI (understand), Architect (design), Data (connect) and Platform (build)" width="900"></p>
 
 # Logikos Nexus
 
