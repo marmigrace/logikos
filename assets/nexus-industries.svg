@@ -3,6 +3,7 @@
 <desc id="d">One common core with industry specialisation as extensions. Banking is a synthetic reference scenario, transport is a synthetic rail demo, and infrastructure, mining, utilities and telecommunications are research only.</desc>
 <style>text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;text-anchor:middle;fill:#14202b}.n{font-size:18px;font-weight:600}.v{font-size:14px;fill:#5b6773}.g{fill:#2b6a8f;font-weight:600;font-size:14px}
 .i{fill:none;stroke:#14202b;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.c{fill:none;stroke:#8a97a3;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}</style>
+<rect width="960" height="440" rx="16" fill="#ffffff"/>
 <rect x="10" y="10" width="940" height="90" rx="12" fill="#f2f4f6"/>
 <text x="480" y="48" style="font-size:22px;font-weight:700">Logikos Nexus Core</text>
 <text x="480" y="78" class="v" style="font-size:16px">Common capabilities, contracts and engineering foundation</text>
