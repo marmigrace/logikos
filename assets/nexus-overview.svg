@@ -3,6 +3,7 @@
 <desc id="d">Logikos Nexus, a composable enterprise intelligence and engineering platform, made of five families: Hub (govern), AI (understand), Architect (design), Data (connect) and Platform (build).</desc>
 <style>text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;text-anchor:middle;fill:#14202b}.n{font-size:17px;font-weight:600}.v{font-size:15px;fill:#5b6773}
 .i{fill:none;stroke:#14202b;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.c{fill:none;stroke:#8a97a3;stroke-width:1.5}</style>
+<rect width="960" height="330" rx="16" fill="#ffffff"/>
 <rect x="10" y="10" width="940" height="92" rx="12" fill="#f2f4f6"/>
 <text x="480" y="52" style="font-size:26px;font-weight:700">Logikos Nexus</text>
 <text x="480" y="82" class="v" style="font-size:16px">Composable enterprise intelligence and engineering platform</text>
