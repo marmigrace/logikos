@@ -1,6 +1,25 @@
-<p align="center"><img src="assets/nexus-overview.svg" alt="Logikos Nexus: five product families, Hub (govern), AI (understand), Architect (design), Data (connect) and Platform (build)" width="900"></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
+  <img src="assets/readme/hero-light.svg" width="100%" alt="Logikos Nexus: know what you have, see what a change will break, and prove it. Design stage. A trace runs from business intent to architecture model to engineering change; AI drafts and explains, a deterministic check decides pass or fail, and the result is evidence a person signs off.">
+</picture>
 
-# Logikos Nexus
+<h1 align="center">Logikos Nexus</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/status-design%20stage-2B6A8F?style=flat-square" alt="Status: design stage">
+  <img src="https://img.shields.io/badge/AI-on%20a%20deterministic%20baseline-2E7D5B?style=flat-square" alt="AI on a deterministic baseline">
+  <img src="https://img.shields.io/badge/data-synthetic%20only-5B6773?style=flat-square" alt="Data: synthetic only">
+  <img src="https://img.shields.io/badge/licence-all%20rights%20reserved-5B6773?style=flat-square" alt="Licence: all rights reserved">
+</p>
+
+<p align="center">
+  <a href="#what-it-looks-like">What it is</a> ·
+  <a href="#how-the-pieces-fit">How it fits</a> ·
+  <a href="#where-id-start-nexus-discover">Nexus Discover</a> ·
+  <a href="#how-i-work">How I work</a> ·
+  <a href="#honest-limits">Limits</a> ·
+  <a href="#talk-to-me">Talk to me</a>
+</p>
 
 **Know what you have, see what a change will break, and prove it.**
 
@@ -21,6 +40,8 @@ Logikos Nexus is my attempt to fix that. It keeps architecture, data and enginee
 ## What it looks like
 
 Nexus has five product families. Each one works on its own, so you only take what you need.
+
+<p align="center"><img src="assets/nexus-overview.svg" alt="Logikos Nexus: five product families, Hub (govern), AI (understand), Architect (design), Data (connect) and Platform (build)" width="900"></p>
 
 | Family | In a word | What it does |
 |---|---|---|
@@ -139,6 +160,22 @@ Discover answers one question before a big change: *what do we actually have, an
 3. It links that list to a model of your enterprise.
 4. It shows what a proposed change would affect.
 5. It bundles the evidence so a reviewer can check it offline.
+
+```mermaid
+flowchart LR
+    A["Your exports<br/>API specs · schemas · lineage"] --> B["Interface and<br/>dataset inventory"]
+    B --> C["Enterprise<br/>model"]
+    C --> D{"Proposed<br/>change"}
+    D --> E["Impact<br/>report"]
+    E --> F["Evidence bundle<br/>reviewed offline"]
+    F --> G(["Named person<br/>signs off"])
+    classDef step fill:#E3EEF5,stroke:#2B6A8F,color:#14202B
+    classDef ok fill:#E2F2EA,stroke:#2E7D5B,color:#14202B
+    class B,C,E step
+    class F,G ok
+```
+
+*Every step above runs as plain code first. AI features layer on top only once each has evidence it works.*
 
 It starts as a command-line tool that produces readable reports and editable diagrams. AI features arrive in stages on top of that deterministic baseline, once each has evidence it works. A hosted service comes later, if at all. Before I invest heavily, I want to talk to people who live with this problem.
 
