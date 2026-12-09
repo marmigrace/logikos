@@ -95,7 +95,7 @@ These are goals, not results I've delivered yet.
 
 <p align="center"><img src="assets/nexus-composition.svg" alt="Offerings are bundles of capabilities, which rely on shared foundations; industry packs plug in as declarative content" width="900"></p>
 
-You choose an **offering**. An offering bundles **capabilities**. Capabilities rely on a small set of **shared foundations**. Industry knowledge plugs in alongside as data.
+You choose an **offering**. An offering bundles **capabilities**. Capabilities rely on a small set of **shared foundations**. Industry knowledge plugs in alongside as data, not code.
 
 ### The 25 capabilities
 
@@ -187,7 +187,7 @@ flowchart LR
 
 *Every step above runs as plain code first. AI features layer on top only once each has evidence it works.*
 
-It starts as a command-line tool that produces readable reports and editable diagrams. AI features arrive in stages on top of that deterministic baseline. A hosted service comes later, if at all. Before I invest heavily, I want to talk to people who live with this problem.
+It starts as a command-line tool that produces readable reports and editable diagrams. AI features arrive in stages on top of that deterministic baseline, once each has evidence it works. A hosted service comes later, if at all. Before I invest heavily, I want to talk to people who live with this problem.
 
 After Discover come reconciliation and assurance checks and then pilot-readiness work. Only later comes anything bigger. The order matters more than the dates.
 
