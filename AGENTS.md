@@ -7,7 +7,7 @@ Shared instructions for coding agents in this repository. Project-specific facts
 - Purpose and owner: Logikos Nexus, a design-stage concept for AI-native enterprise architecture, data and engineering. A personal side project owned by Marmi Richardson.
 - Contents: documents, SVG diagrams and synthetic examples. There is no application code, no deployment and no production system.
 - Data: `examples/` and Logikos Bank use invented data only. Never add real personal, customer, employer or client information, names or documents.
-- Licence: all rights reserved. Do not add a licence or change licence wording without the owner's request.
+- Licence: all rights reserved (see `LICENSE`). Do not add a licence or change licence wording without the owner's request.
 - Generated paths not to edit by hand: none yet.
 
 ## Working rules
