@@ -10,3 +10,10 @@ CLAUDE.local.md
 # Tooling and OS noise
 __pycache__/
 .DS_Store
+
+# Local secrets and agent settings (baseline BL-05)
+.env.local
+.env.production
+
+# Build output and IDE folders (baseline BL-17)
+*.pyc

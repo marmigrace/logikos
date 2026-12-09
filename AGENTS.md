@@ -15,6 +15,27 @@ Shared instructions for coding agents in this repository. Project-specific facts
 
 ## Project facts
 
+- Repository type and level: Documentation or notes, level 1 (Standard shell). See [repository structure](https://marmigrace.github.io/engineering-standards/delivery/repository-structure/).
+
+## Commands
+
+- Setup: none
+- Check: `python3 scripts/check.py` (everything that runs offline; CI adds the baseline check)
+- Test: `python3 scripts/check.py` (runs the checker's own tests)
+
+## Do not touch without approval
+
+Ask a person before changing these, even when the issue seems to need it:
+
+- CI and deploy workflows (`.github/workflows/`)
+- Licence files
+- Authentication, authorisation, cryptography, identity and network policy, wherever they appear
+- Generated or vendored files
+
+Add no new third-party dependency without approval.
+
+## Project facts
+
 - Purpose and owner: Logikos Nexus, a design-stage concept for AI-native enterprise architecture, data and engineering. A personal side project owned by Marmi Richardson.
 - Contents: documents, SVG diagrams and synthetic examples. There is no application code, no deployment and no production system.
 - Data: `examples/` and Logikos Bank use invented data only. Never add real personal, customer, employer or client information, names or documents.
