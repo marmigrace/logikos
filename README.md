@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
-  <img src="assets/readme/hero-light.svg" width="100%" alt="Logikos Nexus: know what you have, see what a change will break, and prove it. Design stage. A trace runs from business intent to architecture model to engineering change; AI drafts and explains, a deterministic check decides pass or fail, and the result is evidence a person signs off.">
+  <img src="assets/readme/hero-light.svg" width="100%" alt="Logikos Nexus: know what you have, see what a change will break, and prove it. A change sits at the centre of rings showing its blast radius across APIs, ledgers, batch jobs and data feeds, and the result is proof a person can check. AI drafts and explains; deterministic code decides pass or fail.">
 </picture>
 
 <h1 align="center">Logikos Nexus</h1>
@@ -219,3 +219,7 @@ I'd like a few conversations with architects and data and delivery leads about h
 ## Licence and contributions
 
 I haven't chosen a licence yet, so all rights are reserved for now. I'm not taking contributions yet.
+
+---
+
+<p align="center"><a href="https://github.com/marmigrace"><img src="assets/readme/avatar.png" width="64" height="64" alt="Marmi's avatar"></a><br><sub>Built by <a href="https://github.com/marmigrace">Marmi</a>.</sub></p>
