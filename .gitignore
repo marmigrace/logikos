@@ -1,0 +1,12 @@
+# Local secrets: never commit these. Commit .env.example instead.
+.env
+.env.*
+!.env.example
+
+# Personal agent settings
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Tooling and OS noise
+__pycache__/
+.DS_Store
