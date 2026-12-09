@@ -1,6 +1,6 @@
 # Security policy
 
-Logikos Nexus is at the design stage. This repository holds documents, diagrams and synthetic examples only; nothing here is released or deployed.
+Logikos Nexus is at the design stage. This repository holds documents, diagrams and synthetic examples only. Nothing here is released or deployed.
 
 Do not disclose vulnerabilities, credentials or sensitive data in a public issue or pull request.
 

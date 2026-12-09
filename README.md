@@ -12,16 +12,7 @@
   <img src="https://img.shields.io/badge/licence-all%20rights%20reserved-5B6773?style=flat-square" alt="Licence: all rights reserved">
 </p>
 
-<p align="center">
-  <a href="#what-it-looks-like">What it is</a> ·
-  <a href="#how-the-pieces-fit">How it fits</a> ·
-  <a href="#where-id-start-nexus-discover">Nexus Discover</a> ·
-  <a href="#how-i-work">How I work</a> ·
-  <a href="#honest-limits">Limits</a> ·
-  <a href="#talk-to-me">Talk to me</a>
-</p>
-
-**Know what you have, see what a change will break, and prove it.**
+**Know what you have, see what a change will break and prove it.**
 
 An AI-native platform for enterprise architecture, data and engineering, where every result that matters is checked by code you can trust.
 
@@ -29,13 +20,32 @@ Big technology changes go wrong when nobody can say what is connected to what. A
 
 Logikos Nexus is my attempt to fix that. It keeps architecture, data and engineering decisions in a form that software can check and people can review, so you can trace a change from the business reason to the code and the evidence.
 
-> **Where this stands:** design stage. Nothing is released or for sale. This repository shows the approach, and I'm building it on my own.
+**Status:** Active. It is at the design stage and nothing is released or for sale. This repository shows the approach, and I'm building it on my own.
+
+## Contents
+
+- [Who it's for](#who-its-for)
+- [What it looks like](#what-it-looks-like)
+- [The problems it goes after](#the-problems-it-goes-after)
+- [What it is not](#what-it-is-not)
+- [How the pieces fit](#how-the-pieces-fit)
+- [Where I'd start: Nexus Discover](#where-id-start-nexus-discover)
+- [How I work](#how-i-work)
+- [Honest limits](#honest-limits)
+- [Getting started](#getting-started)
+- [Examples](#examples)
+- [How it's checked](#how-its-checked)
+- [Checks](#checks)
+- [Talk to me](#talk-to-me)
+- [Contributing](#contributing)
+- [Security](#security)
+- [Licence](#licence)
 
 ## Who it's for
 
-- **Architects** whose models and diagrams fall out of date.
-- **Data and integration teams** who need a trustworthy list of interfaces and data flows.
-- **Delivery leads** who want every change tied to a reason, a design, evidence and a named approver.
+- Architects whose models and diagrams fall out of date.
+- Data and integration teams who need a trustworthy list of interfaces and data flows.
+- Delivery leads who want every change tied to a reason, a design, evidence and a named approver.
 
 ## What it looks like
 
@@ -85,7 +95,7 @@ These are goals, not results I've delivered yet.
 
 <p align="center"><img src="assets/nexus-composition.svg" alt="Offerings are bundles of capabilities, which rely on shared foundations; industry packs plug in as declarative content" width="900"></p>
 
-You choose an **offering**. An offering bundles **capabilities**. Capabilities rely on a small set of **shared foundations**. Industry knowledge plugs in alongside as data, not code.
+You choose an **offering**. An offering bundles **capabilities**. Capabilities rely on a small set of **shared foundations**. Industry knowledge plugs in alongside as data.
 
 ### The 25 capabilities
 
@@ -93,11 +103,11 @@ Each has one owner and a deterministic baseline that decides mandatory outcomes.
 
 | Family | Capabilities |
 |---|---|
-| **Hub** | Portfolio and roadmap · Investment and value · Obligations and regulation · Risk, approval and assurance records · Transformation management |
-| **AI** | Knowledge · Agents and workflows · AI governance · AI evaluation · AI cost and value |
-| **Architect** | Enterprise modelling · Solution design · Conformance checks · Dependency and impact analysis · Transition and merger scenarios |
-| **Data** | Interface and data inventory · Contract and drift checks · Migration reconciliation · Reporting equivalence · Data quality rules |
-| **Platform** | Delivery and DevSecOps · Cloud engineering as code · Security engineering · Operational assurance · Modernisation tooling |
+| **Hub** | Portfolio and roadmap<br>Investment and value<br>Obligations and regulation<br>Risk, approval and assurance records<br>Transformation management |
+| **AI** | Knowledge<br>Agents and workflows<br>AI governance<br>AI evaluation<br>AI cost and value |
+| **Architect** | Enterprise modelling<br>Solution design<br>Conformance checks<br>Dependency and impact analysis<br>Transition and merger scenarios |
+| **Data** | Interface and data inventory<br>Contract and drift checks<br>Migration reconciliation<br>Reporting equivalence<br>Data quality rules |
+| **Platform** | Delivery and DevSecOps<br>Cloud engineering as code<br>Security engineering<br>Operational assurance<br>Modernisation tooling |
 
 ### Ten shared foundations
 
@@ -120,12 +130,12 @@ These are common mechanisms, not products or separate services.
 
 - A capability says what it needs and what it can merely use. AI sits on top of the deterministic baseline, so pass and fail results never rest on a model being right.
 - Dependencies between capabilities never loop back on themselves, and a script checks that.
-- If an offering includes a capability, that capability's own needs come with it. You never have to buy another family just to make something run.
+- If an offering includes a capability, that capability's own needs come with it. You never have to buy another family to make something run.
 - Every family has at least one offering that stands alone.
 
 ### Example offerings
 
-Families combine like building blocks. **Nexus Discover** is the candidate first offering: Data inventory, Architect modelling and impact analysis, and Hub assurance. The rest are **ideas only. They aren't committed or scheduled, and I'm not building them yet.**
+Families combine like building blocks. **Nexus Discover** is the candidate first offering: Data inventory, Architect modelling and impact analysis and Hub assurance. The rest are **ideas only. They aren't committed or scheduled, and I'm not building them yet.**
 
 | Offering (illustrative) | Built from |
 |---|---|
@@ -177,32 +187,21 @@ flowchart LR
 
 *Every step above runs as plain code first. AI features layer on top only once each has evidence it works.*
 
-It starts as a command-line tool that produces readable reports and editable diagrams. AI features arrive in stages on top of that deterministic baseline, once each has evidence it works. A hosted service comes later, if at all. Before I invest heavily, I want to talk to people who live with this problem.
+It starts as a command-line tool that produces readable reports and editable diagrams. AI features arrive in stages on top of that deterministic baseline. A hosted service comes later, if at all. Before I invest heavily, I want to talk to people who live with this problem.
 
-After Discover come reconciliation and assurance checks, then pilot-readiness work, and only later anything bigger. The order matters more than the dates.
+After Discover come reconciliation and assurance checks and then pilot-readiness work. Only later comes anything bigger. The order matters more than the dates.
 
 ## How I work
 
-1. **Plain code decides, AI does the heavy lifting.** If a script, schema or rule does a job reliably, I use it. AI proposes, explains and orchestrates. It never changes a pass or fail result.
-2. **AI at the heart, results on solid ground.** AI drives understanding, drafting and orchestration. Mandatory results are checked by deterministic code, so they never depend on a model being available or correct.
-3. **Evidence, not assertions.** Results come with the commands, versions and outputs that produced them.
-4. **People sign off.** Nothing is accepted, merged or shipped automatically. A named person decides.
-5. **Simple and cheap to run.** Managed services over self-hosted. Modules over a swarm of services.
-6. **Industry neutral.** Industry knowledge arrives as packs, not forks.
-7. **Everything as code, where it helps.** Architecture, policies, contracts and tests live in version control.
-8. **Open standards and swappable parts.** AI models, cloud providers and adapters can be swapped.
-9. **Accountable people.** AI assists decisions. It doesn't replace the person responsible.
-
-## How it's checked
-
-- Standards are written as small, structured records. A script checks the ones that can be checked automatically. For the rest, the record says so and a person decides.
-- Money and reconciliation results are meant to be judged by code against expected answers set independently.
-- Where an AI reviewed something, I note which one and what it can't tell me. That isn't independent assurance.
-
-## Examples
-
-- [A standards record](examples/standard-record.yaml): sanitised and illustrative. The format may change.
-- [A made-up Bank scenario](examples/bank-scenario.md): tracing what a payments API change would touch, using invented data.
+1. Plain code decides, AI does the heavy lifting. If a script, schema or rule does a job reliably, I use it. AI proposes, explains and orchestrates. It never changes a pass or fail result.
+2. AI at the heart, results on solid ground. AI drives understanding, drafting and orchestration. Mandatory results are checked by deterministic code, so they never depend on a model being available or correct.
+3. Evidence, not assertions. Results come with the commands, versions and outputs that produced them.
+4. People sign off. Nothing is accepted, merged or shipped automatically. A named person decides.
+5. Simple and cheap to run. Managed services over self-hosted. Modules over a swarm of services.
+6. Industry neutral. Industry knowledge arrives as packs, not forks.
+7. Everything as code, where it helps. Architecture, policies, contracts and tests live in version control.
+8. Open standards and swappable parts. AI models, cloud providers and adapters can be swapped.
+9. Accountable people. AI assists decisions. It doesn't replace the person responsible.
 
 ## Honest limits
 
@@ -212,13 +211,40 @@ After Discover come reconciliation and assurance checks, then pilot-readiness wo
 - I don't yet know how much demand there is, so conversations come first.
 - Azure is the first planned home, with other clouds in mind. Nothing is deployed.
 
+## Getting started
+
+There is no application code, deployment or production system, so start by reading. [What it looks like](#what-it-looks-like) covers the five product families. [Where I'd start: Nexus Discover](#where-id-start-nexus-discover) covers the first planned offering.
+
+## Examples
+
+- [A standards record](examples/standard-record.yaml): sanitised and illustrative. The format may change.
+- [A made-up Bank scenario](examples/bank-scenario.md): tracing what a payments API change would touch, using invented data.
+
+## How it's checked
+
+- Standards are written as small, structured records. A script checks the ones that can be checked automatically. For the rest, the record says so and a person decides.
+- Money and reconciliation results are meant to be judged by code against expected answers set independently.
+- Where an AI reviewed something, I note which one and what it can't tell me. That isn't independent assurance.
+
+## Checks
+
+`python3 scripts/check.py` checks that local links and image paths resolve, that SVG files are well-formed XML and that text files end with a newline. It also runs its own unit tests. CI runs the same command.
+
 ## Talk to me
 
 I'd like a few conversations with architects and data and delivery leads about how you handle this today. Open an issue here titled **"Conversation"** with a line about your situation. Feedback works the same way. You can also find me on [LinkedIn](https://www.linkedin.com/in/marmirichardson/).
 
-## Licence and contributions
+## Contributing
 
-All rights reserved. See [LICENSE](LICENSE). You're welcome to read it and talk to me about it, but please don't reuse the content without asking. I'm not taking contributions yet.
+I'm not taking contributions yet. Changes here start as an issue, then a pull request that closes it, after `python3 scripts/check.py`. [AGENTS.md](AGENTS.md) has the rules.
+
+## Security
+
+[SECURITY.md](SECURITY.md) says how to report a problem privately.
+
+## Licence
+
+All rights reserved. See [LICENSE](LICENSE). You're welcome to read it and talk to me about it, but please don't reuse the content without asking.
 
 ---
 
