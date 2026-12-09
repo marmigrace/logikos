@@ -1,0 +1,2 @@
+# Engineering Standards baseline exceptions, one "BL-NN: reason" per line.
+# None: every automated Core control is met.
