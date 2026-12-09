@@ -17,9 +17,23 @@
     "Stop": [
       {
         "hooks": [
-          { "type": "command", "command": "python3 scripts/check.py 1>&2 || exit 2" }
+          {
+            "type": "command",
+            "command": "python3 scripts/check.py 1>&2 || exit 2"
+          }
         ]
       }
     ]
+  },
+  "extraKnownMarketplaces": {
+    "engineering-standards": {
+      "source": {
+        "source": "github",
+        "repo": "marmigrace/engineering-standards"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "core@engineering-standards": true
   }
 }
