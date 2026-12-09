@@ -1,0 +1,13 @@
+# This repository has no package manifests yet, so only GitHub Actions are updated.
+# Add pip, npm or other ecosystems when code arrives.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 7  # wait a week before adopting a new release (supply-chain safety)
+    groups:
+      actions:
+        patterns: ["*"]
