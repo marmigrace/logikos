@@ -34,7 +34,7 @@ jobs:
           persist-credentials: false
       - name: Check the baseline
         # Pinned to the main commit that added the Action; move to the baseline-2026.12 tag's SHA once released.
-        uses: marmigrace/engineering-standards@1a8bb72fd944ff45763857e50187edddaf9350dc
+        uses: marmigrace/engineering-standards@1cd03701568359c94469fabb2981456093c41048 # main 2026-12-09, baseline 2026.12 (untagged)
         with:
           tiers: core,ai  # Core is checked; AI lists the review items for an AI-native design
 
