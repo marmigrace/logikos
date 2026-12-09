@@ -218,7 +218,7 @@ I'd like a few conversations with architects and data and delivery leads about h
 
 ## Licence and contributions
 
-I haven't chosen a licence yet, so all rights are reserved for now. I'm not taking contributions yet.
+All rights reserved. See [LICENSE](LICENSE). You're welcome to read it and talk to me about it, but please don't reuse the content without asking. I'm not taking contributions yet.
 
 ---
 
