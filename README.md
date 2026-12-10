@@ -173,7 +173,7 @@ Discover answers one question before a big change: *what do we actually have, an
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/diagrams/readme-flow-dark.excalidraw.svg">
-  <img alt="Flow from left to right: your exports (API specs, schemas and lineage) become an interface and dataset inventory, then the enterprise model. A proposed change is checked against it to produce an impact report, then an evidence bundle reviewed offline, then a named person signs off." src="./docs/diagrams/readme-flow-light.excalidraw.svg">
+  <img alt="Five steps from left to right. 1, your exports: API specs, schemas and lineage. 2, an interface and dataset inventory. 3, linked to your enterprise model. 4, the impact of a proposed change. 5, an evidence bundle a reviewer checks offline." src="./docs/diagrams/readme-flow-light.excalidraw.svg">
 </picture>
 
 *Every step above runs as plain code first. AI features layer on top only once each has evidence it works.*
