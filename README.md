@@ -171,19 +171,10 @@ Discover answers one question before a big change: *what do we actually have, an
 4. It shows what a proposed change would affect.
 5. It bundles the evidence so a reviewer can check it offline.
 
-```mermaid
-flowchart LR
-    A["Your exports<br/>API specs · schemas · lineage"] --> B["Interface and<br/>dataset inventory"]
-    B --> C["Enterprise<br/>model"]
-    C --> D{"Proposed<br/>change"}
-    D --> E["Impact<br/>report"]
-    E --> F["Evidence bundle<br/>reviewed offline"]
-    F --> G(["Named person<br/>signs off"])
-    classDef step fill:#E3EEF5,stroke:#2B6A8F,color:#14202B
-    classDef ok fill:#E2F2EA,stroke:#2E7D5B,color:#14202B
-    class B,C,E step
-    class F,G ok
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/diagrams/readme-flow-dark.excalidraw.svg">
+  <img alt="Five steps from left to right. 1, your exports: API specs, schemas and lineage. 2, an interface and dataset inventory. 3, linked to your enterprise model. 4, the impact of a proposed change. 5, an evidence bundle a reviewer checks offline." src="./docs/diagrams/readme-flow-light.excalidraw.svg">
+</picture>
 
 *Every step above runs as plain code first. AI features layer on top only once each has evidence it works.*
 
