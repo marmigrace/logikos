@@ -173,7 +173,7 @@ Discover answers one question before a big change: *what do we actually have, an
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/diagrams/readme-flow-dark.excalidraw.svg">
-  <img alt="Where I'd start: Nexus Discover: Your exports API specs · schemas · lineage; Interface and dataset inventory; Enterprise model; Proposed change; Impact report; Evidence bundle reviewed offline; Named person signs off" src="./docs/diagrams/readme-flow-light.excalidraw.svg">
+  <img alt="Where I'd start: Nexus Discover: Your exports API specs · schemas · lineage. Interface and dataset inventory. Enterprise model. Proposed change. Impact report. Evidence bundle reviewed offline. Named person signs off" src="./docs/diagrams/readme-flow-light.excalidraw.svg">
 </picture>
 
 *Every step above runs as plain code first. AI features layer on top only once each has evidence it works.*
