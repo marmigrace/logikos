@@ -16,9 +16,9 @@
 
 An AI-native platform for enterprise architecture, data and engineering, where every result that matters is checked by code you can trust.
 
-Big technology changes go wrong when nobody can say what is connected to what. Architecture documents go stale. Data moves between systems and nobody can show it arrived intact. Decisions and the engineering work behind them drift apart.
+Big technology changes go wrong when nobody can say what is connected to what. Architecture documents go stale about a week after the review. Data moves between systems and nobody can show it arrived intact. Decisions and the engineering work behind them drift apart, quietly, like socks in a dryer.
 
-Logikos Nexus is my attempt to fix that. It keeps architecture, data and engineering decisions in a form that software can check and people can review, so you can trace a change from the business reason to the code and the evidence.
+Logikos Nexus is my attempt to fix that, mostly because I've been the person in the room asking "but what else talks to this?" more times than I'd like to admit. It keeps architecture, data and engineering decisions in a form that software can check and people can review, so you can trace a change from the business reason to the code and the evidence.
 
 **Status:** Active. It is at the design stage and nothing is released or for sale. This repository shows the approach, and I'm building it on my own.
 
@@ -223,7 +223,7 @@ There is no application code, deployment or production system, so start by readi
 
 ## Talk to me
 
-I'd like a few conversations with architects and data and delivery leads about how you handle this today. Open an issue here titled **"Conversation"** with a line about your situation. Feedback works the same way. You can also find me on [LinkedIn](https://www.linkedin.com/in/marmirichardson/).
+I'd love a few conversations with architects and data and delivery leads about how you handle this today. Open an issue here titled **"Conversation"** with a line about your situation. Feedback works the same way. You can also find me on [LinkedIn](https://www.linkedin.com/in/marmirichardson/).
 
 ## Contributing
 
