@@ -145,7 +145,7 @@ Families combine like building blocks. **Nexus Discover** is the candidate first
 | Nexus Modernise | Architect, Data, Platform, Hub |
 | Nexus Enterprise | All five families |
 
-AI agents, knowledge and orchestration run through all of these, arriving in stages on top of a deterministic baseline.
+AI agents, knowledge and orchestration run through all of these, arriving in stages.
 
 ### One core, many industries
 
@@ -178,7 +178,7 @@ Discover answers one question before a big change: *what do we actually have, an
 
 *Every step above runs as plain code first. AI features layer on top only once each has evidence it works.*
 
-It starts as a command-line tool that produces readable reports and editable diagrams. AI features arrive in stages on top of that deterministic baseline, once each has evidence it works. A hosted service comes later, if at all. Before I invest heavily, I want to talk to people who live with this problem.
+It starts as a command-line tool that produces readable reports and editable diagrams. A hosted service comes later, if at all. Before I invest heavily, I want to talk to people who live with this problem.
 
 After Discover come reconciliation and assurance checks and then pilot-readiness work. Only later comes anything bigger. The order matters more than the dates.
 
@@ -204,7 +204,7 @@ After Discover come reconciliation and assurance checks and then pilot-readiness
 
 ## Getting started
 
-There is no application code, deployment or production system, so start by reading. [What it looks like](#what-it-looks-like) covers the five product families. [Where I'd start: Nexus Discover](#where-id-start-nexus-discover) covers the first planned offering.
+There's no application code, deployment or production system, so start by reading. [What it looks like](#what-it-looks-like) covers the five product families. [Where I'd start: Nexus Discover](#where-id-start-nexus-discover) covers the first planned offering.
 
 ## Examples
 
