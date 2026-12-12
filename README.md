@@ -16,9 +16,9 @@
 
 An AI-native platform for enterprise architecture, data and engineering, where every result that matters is checked by code you can trust.
 
-Big technology changes go wrong when nobody can say what is connected to what. Architecture documents go stale. Data moves between systems and nobody can show it arrived intact. Decisions and the engineering work behind them drift apart.
+Big technology changes go wrong when nobody can say what is connected to what. Architecture documents go stale about a week after the review. Data moves between systems and nobody can show it arrived intact. Decisions and the engineering work behind them drift apart, quietly, like socks in a dryer.
 
-Logikos Nexus is my attempt to fix that. It keeps architecture, data and engineering decisions in a form that software can check and people can review, so you can trace a change from the business reason to the code and the evidence.
+Logikos Nexus is my attempt to fix that, mostly because I've been the person in the room asking "but what else talks to this?" more times than I'd like to admit. It keeps architecture, data and engineering decisions in a form that software can check and people can review, so you can trace a change from the business reason to the code and the evidence.
 
 **Status:** Active. It is at the design stage and nothing is released or for sale. This repository shows the approach, and I'm building it on my own.
 
@@ -145,7 +145,7 @@ Families combine like building blocks. **Nexus Discover** is the candidate first
 | Nexus Modernise | Architect, Data, Platform, Hub |
 | Nexus Enterprise | All five families |
 
-AI agents, knowledge and orchestration run through all of these, arriving in stages on top of a deterministic baseline.
+AI agents, knowledge and orchestration run through all of these, arriving in stages.
 
 ### One core, many industries
 
@@ -178,7 +178,7 @@ Discover answers one question before a big change: *what do we actually have, an
 
 *Every step above runs as plain code first. AI features layer on top only once each has evidence it works.*
 
-It starts as a command-line tool that produces readable reports and editable diagrams. AI features arrive in stages on top of that deterministic baseline, once each has evidence it works. A hosted service comes later, if at all. Before I invest heavily, I want to talk to people who live with this problem.
+It starts as a command-line tool that produces readable reports and editable diagrams. A hosted service comes later, if at all. Before I invest heavily, I want to talk to people who live with this problem.
 
 After Discover come reconciliation and assurance checks and then pilot-readiness work. Only later comes anything bigger. The order matters more than the dates.
 
@@ -204,7 +204,7 @@ After Discover come reconciliation and assurance checks and then pilot-readiness
 
 ## Getting started
 
-There is no application code, deployment or production system, so start by reading. [What it looks like](#what-it-looks-like) covers the five product families. [Where I'd start: Nexus Discover](#where-id-start-nexus-discover) covers the first planned offering.
+There's no application code, deployment or production system, so start by reading. [What it looks like](#what-it-looks-like) covers the five product families. [Where I'd start: Nexus Discover](#where-id-start-nexus-discover) covers the first planned offering.
 
 ## Examples
 
@@ -223,7 +223,7 @@ There is no application code, deployment or production system, so start by readi
 
 ## Talk to me
 
-I'd like a few conversations with architects and data and delivery leads about how you handle this today. Open an issue here titled **"Conversation"** with a line about your situation. Feedback works the same way. You can also find me on [LinkedIn](https://www.linkedin.com/in/marmirichardson/).
+I'd love a few conversations with architects and data and delivery leads about how you handle this today. Open an issue here titled **"Conversation"** with a line about your situation. Feedback works the same way. You can also find me on [LinkedIn](https://www.linkedin.com/in/marmirichardson/).
 
 ## Contributing
 
@@ -239,4 +239,4 @@ All rights reserved. See [LICENSE](LICENSE). You're welcome to read it and talk 
 
 ---
 
-<p align="center"><a href="https://github.com/marmigrace"><img src="assets/readme/avatar.png" height="120" alt="Marmi's avatar, a marker caricature"></a><br><sub>Built by <a href="https://github.com/marmigrace">Marmi</a>.</sub></p>
+<p align="center"><a href="https://github.com/marmigrace"><img src="assets/readme/avatar.png" height="120" alt="Marmi's avatar, a marker caricature"></a> <img src="assets/readme/obie-and-yuki.jpg" height="120" alt="Watercolour of Yuki, a cream long-haired dachshund with red speckles, and Obie, a black and tan long-haired dachshund, beside a code review with a pawprint stamp. AI-generated with Gemini."><br><sub>Built by <a href="https://github.com/marmigrace">Marmi</a>. Reviewed by Yuki and Obie, mostly for snacks. Dog illustration AI-generated with Gemini.</sub></p>
