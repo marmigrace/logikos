@@ -12,15 +12,17 @@
   <img src="https://img.shields.io/badge/licence-all%20rights%20reserved-5B6773?style=flat-square" alt="Licence: all rights reserved">
 </p>
 
-**Know what you have, see what a change will break and prove it.**
+**Logikos Nexus is a design for helping architects and engineers work out what a proposed change could break.**
 
-An AI-native platform for enterprise architecture, data and engineering, where every result that matters is checked by code you can trust.
+**Status:** Active. This repository contains design notes, diagrams and synthetic examples. There’s no application to install or product for sale.
 
-Big technology changes go wrong when nobody can say what is connected to what. Architecture documents go stale about a week after the review. Data moves between systems and nobody can show it arrived intact. Decisions and the engineering work behind them drift apart, quietly, like socks in a dryer.
+A team wants to remove a field from a payments API. The API still works. Does the job that matches payments to invoices still work too?
 
-Logikos Nexus is my attempt to fix that, mostly because I've been the person in the room asking "but what else talks to this?" more times than I'd like to admit. It keeps architecture, data and engineering decisions in a form that software can check and people can review, so you can trace a change from the business reason to the code and the evidence.
+That’s where I’d start. In the [fictional bank scenario](examples/bank-scenario.md), the design links an interface to the applications and business processes that depend on it. A reviewer could follow each link back to the source and see what the team still needs to confirm.
 
-**Status:** Active. It is at the design stage and nothing is released or for sale. This repository shows the approach, and I'm building it on my own.
+That’s **Architecture as Code** in this design. The relationships live in versioned records. A change to a contract can be compared with those records, and a diagram can show the result.
+
+[Walk through the proposed change](#where-id-start-nexus-discover) or [run the documentation checks](#checks).
 
 ## Contents
 
@@ -49,11 +51,11 @@ Logikos Nexus is my attempt to fix that, mostly because I've been the person in 
 
 ## What it looks like
 
-Nexus has five product families. Each one works on its own, so you only take what you need.
+The design groups the work into five product families. The aim is to let a team adopt only the capabilities it needs.
 
 <p align="center"><img src="assets/nexus-overview.svg" alt="Logikos Nexus: five product families, Hub (govern), AI (understand), Architect (design), Data (connect) and Platform (build)" width="900"></p>
 
-| Family | In a word | What it does |
+| Family | In a word | Proposed responsibility |
 |---|---|---|
 | **Hub** | Govern | Portfolio, value, obligations and assurance across everything else |
 | **AI** | Understand | The heart of Nexus: grounded knowledge, agents and orchestration, measured and swappable |
@@ -61,7 +63,7 @@ Nexus has five product families. Each one works on its own, so you only take wha
 | **Data** | Connect | Finds interfaces, datasets and lineage. Checks data contracts and migrations |
 | **Platform** | Build | Shared engineering, security, release and operations foundations |
 
-**Logikos Bank** is a made-up bank used to test and demonstrate all of this. It uses invented data only. It is not a product, and it makes no claims about real banking or regulation.
+**Logikos Bank** is the fictional setting for the worked examples. It uses invented data only. It is not a product, and it makes no claims about real banking or regulation.
 
 ## The problems it goes after
 
@@ -82,14 +84,7 @@ These are goals, not results I've delivered yet.
 
 ## What it is not
 
-| Nexus is not | It is |
-|---|---|
-| Another general-purpose AI chatbot | Governed intelligence for the enterprise |
-| Another place to store architecture documents | Architecture you can run checks against |
-| A replacement for your applications | A layer that connects the ones you have |
-| A cloud provider | An engineering platform that stays portable |
-| A replacement for your data platform | Discovery, integration and assurance around it |
-| A pile of prompts | A tested product someone can support |
+Nexus would use exports from existing applications and data platforms. Teams would keep operating those systems and authorising changes. The first design focuses on finding dependencies and showing the evidence behind each one.
 
 ## How the pieces fit
 
@@ -113,7 +108,7 @@ Each has one owner and a deterministic baseline that decides mandatory outcomes.
 
 These are common mechanisms, not products or separate services.
 
-| Foundation | What it guarantees |
+| Foundation | Intended behaviour |
 |---|---|
 | Identity and tenancy | Every request carries who and which customer it is for. Crossing that line is refused |
 | Entitlement | A clear answer to "what may this customer run?" |
@@ -126,12 +121,9 @@ These are common mechanisms, not products or separate services.
 | Execution | Bounded jobs with limits, retries and safe re-runs |
 | Observability | Logs, traces and cost signals that line up |
 
-### Buying one thing doesn't force you to buy another
+### How capabilities depend on each other
 
-- A capability says what it needs and what it can merely use. AI sits on top of the deterministic baseline, so pass and fail results never rest on a model being right.
-- Dependencies between capabilities never loop back on themselves, and a script checks that.
-- If an offering includes a capability, that capability's own needs come with it. You never have to buy another family to make something run.
-- Every family has at least one offering that stands alone.
+The design calls for each offering to include the capabilities it needs. A check would flag circular dependencies. The proposed composition rules still need to be tested.
 
 ### Example offerings
 
@@ -145,7 +137,7 @@ Families combine like building blocks. **Nexus Discover** is the candidate first
 | Nexus Modernise | Architect, Data, Platform, Hub |
 | Nexus Enterprise | All five families |
 
-AI agents, knowledge and orchestration run through all of these, arriving in stages.
+The design leaves room for AI to explain findings once the underlying checks have been tested.
 
 ### One core, many industries
 
@@ -163,36 +155,28 @@ Nexus has no connection to operational or safety-critical systems, and packs can
 
 ## Where I'd start: Nexus Discover
 
-Discover answers one question before a big change: *what do we actually have, and what will this touch?*
+Nexus Discover is the first idea I’d test. Here’s how I’d use it for the proposed payments API change.
 
-1. You give it exported files from your own systems: API descriptions, database definitions and data lineage.
-2. It builds a list of interfaces and datasets.
-3. It links that list to a model of your enterprise.
-4. It shows what a proposed change would affect.
-5. It bundles the evidence so a reviewer can check it offline.
+1. Compare the two versions of the API description and identify the removed field.
+2. Find the applications recorded against that interface. Check which of them actually read the field.
+3. Trace each confirmed dependency to the business process it supports, such as invoice reconciliation.
+4. Show the reviewer the source version and the evidence for each match. Flag any consumers we couldn’t verify.
+5. Ask the team to decide whether to keep the field, version the API or migrate the consumers first.
+
+A missing dependency in an inventory could mean the inventory is incomplete. The report should make that uncertainty visible.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/diagrams/readme-flow-dark.excalidraw.svg">
   <img alt="Five steps from left to right. 1, your exports: API specs, schemas and lineage. 2, an interface and dataset inventory. 3, linked to your enterprise model. 4, the impact of a proposed change. 5, an evidence bundle a reviewer checks offline." src="./docs/diagrams/readme-flow-light.excalidraw.svg">
 </picture>
 
-*Every step above runs as plain code first. AI features layer on top only once each has evidence it works.*
-
-It starts as a command-line tool that produces readable reports and editable diagrams. A hosted service comes later, if at all. Before I invest heavily, I want to talk to people who live with this problem.
-
-After Discover come reconciliation and assurance checks and then pilot-readiness work. Only later comes anything bigger. The order matters more than the dates.
+I’d start with a command-line tool that produces a report a reviewer can check offline. A hosted service is a later possibility.
 
 ## How I work
 
-1. Plain code decides, AI does the heavy lifting. If a script, schema or rule does a job reliably, I use it. AI proposes, explains and orchestrates. It never changes a pass or fail result.
-2. AI at the heart, results on solid ground. AI drives understanding, drafting and orchestration. Mandatory results are checked by deterministic code, so they never depend on a model being available or correct.
-3. Evidence, not assertions. Results come with the commands, versions and outputs that produced them.
-4. People sign off. Nothing is accepted, merged or shipped automatically. A named person decides.
-5. Simple and cheap to run. Managed services over self-hosted. Modules over a swarm of services.
-6. Industry neutral. Industry knowledge arrives as packs, not forks.
-7. Everything as code, where it helps. Architecture, policies, contracts and tests live in version control.
-8. Open standards and swappable parts. AI models, cloud providers and adapters can be swapped.
-9. Accountable people. AI assists decisions. It doesn't replace the person responsible.
+- Keep the contracts, model, policies and tests in version control. Record the input, command and result together.
+- Use code to compare versions and check rules. AI can help explain a finding. A person decides whether to accept a change.
+- Keep industry-specific rules in separate packs. Start with a small implementation and use open formats so providers can change.
 
 ## Honest limits
 
@@ -213,7 +197,7 @@ There's no application code, deployment or production system, so start by readin
 
 ## How it's checked
 
-- Standards are written as small, structured records. A script checks the ones that can be checked automatically. For the rest, the record says so and a person decides.
+- The proposed product would check structured rules in code and identify decisions that need human judgement. The repository checks below cover the documentation.
 - Money and reconciliation results are meant to be judged by code against expected answers set independently.
 - Where an AI reviewed something, I note which one and what it can't tell me. That isn't independent assurance.
 
