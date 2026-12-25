@@ -29,7 +29,6 @@ That’s **Architecture as Code** in this design. The relationships live in vers
 ## Contents
 
 - [Getting started](#getting-started)
-- [Who it's for](#who-its-for)
 - [The five product families](#the-five-product-families)
 - [The problems it goes after](#the-problems-it-goes-after)
 - [What it is not](#what-it-is-not)
@@ -57,12 +56,6 @@ python3 scripts/check.py
 ```
 
 A passing run prints `OK` for the checker's own unit tests, then `Checked N files: 0 problem(s)`. The checker uses only the Python standard library and Git.
-
-## Who it's for
-
-- Architects whose models and diagrams fall out of date.
-- Data and integration teams who need a trustworthy list of interfaces and data flows.
-- Delivery leads who want every change tied to a reason, a design, evidence and a named approver.
 
 ## The five product families
 
