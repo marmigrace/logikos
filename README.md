@@ -14,7 +14,7 @@
 
 **Logikos Nexus is a design for helping architects and engineers work out what a proposed change could break.**
 
-**Status:** Active. This repository contains design notes, diagrams and synthetic examples. There’s no application to install or product for sale.
+**Status:** Design stage. This repository contains design notes, diagrams and synthetic examples. There’s no application to install or product for sale.
 
 A team wants to remove a field from a payments API. The API still works. Does the job that matches payments to invoices still work too?
 
@@ -94,7 +94,7 @@ You choose an **offering**. An offering bundles **capabilities**. Capabilities r
 
 ### The 25 capabilities
 
-Each has one owner and a deterministic baseline that decides mandatory outcomes. AI works on top of that baseline. Five capabilities need no AI at all.
+Each has one owner and a deterministic baseline that decides mandatory outcomes. AI works on top of that baseline. The bank scenario says steps 2 to 5 need no AI at all.
 
 | Family | Capabilities |
 |---|---|
@@ -189,6 +189,16 @@ I’d start with a command-line tool that produces a report a reviewer can check
 ## Getting started
 
 There's no application code, deployment or production system, so start by reading. [What it looks like](#what-it-looks-like) covers the five product families. [Where I'd start: Nexus Discover](#where-id-start-nexus-discover) covers the first planned offering.
+
+To check the repository locally, you need Git and Python 3.9 or later:
+
+```bash
+git clone https://github.com/marmigrace/logikos.git
+cd logikos
+python3 scripts/check.py
+```
+
+A passing run prints `OK` for the checker's own unit tests, then `Checked N files: 0 problem(s)`. The checker uses only the Python standard library and Git.
 
 ## Examples
 
