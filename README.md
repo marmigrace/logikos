@@ -196,7 +196,7 @@ I’d start with a command-line tool that produces a report a reviewer can check
 ## Honest limits
 
 - It's early. There is no released product, no production use and no customers.
-- I'm one person, so the scope is deliberately small.
+- One person maintains this, so the scope is deliberately small.
 - Nobody independent has reviewed the security or accounting aspects yet.
 - I don't yet know how much demand there is, so conversations come first.
 - Azure is the first planned home, with other clouds in mind. Nothing is deployed.
