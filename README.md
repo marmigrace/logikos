@@ -14,7 +14,7 @@
 
 **Logikos Nexus is a design for helping architects and engineers work out what a proposed change could break.**
 
-**Status:** Design stage. This repository contains design notes, diagrams and synthetic examples. There’s no application to install or product for sale.
+**Status:** Active, at design stage. This repository contains design notes, diagrams and synthetic examples. There’s no application to install or product for sale.
 
 A team wants to remove a field from a payments API. The API still works. Does the job that matches payments to invoices still work too?
 
