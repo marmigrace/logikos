@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-labelledby="t d">
 <title id="t">Logikos Nexus Core and industry extensions</title>
-<desc id="d">One common core with industry specialisation as extensions. Banking is a synthetic reference scenario, transport is a synthetic rail demo, and infrastructure, mining, utilities and telecommunications are research only.</desc>
+<desc id="d">One common core with industry specialisation as extensions. Banking is a synthetic reference scenario, transport is a rail idea with no demo yet, and infrastructure, mining, utilities and telecommunications are research only.</desc>
 <style>text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;text-anchor:middle;fill:#14202b}.n{font-size:18px;font-weight:600}.v{font-size:14px;fill:#5b6773}.g{fill:#2b6a8f;font-weight:600;font-size:14px}
 .i{fill:none;stroke:#14202b;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.c{fill:none;stroke:#8a97a3;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}</style>
 <rect width="960" height="440" rx="16" fill="#ffffff"/>
@@ -13,7 +13,7 @@
 <text x="160.0" y="220" class="n">Banking</text><text x="160.0" y="242" class="g">Synthetic reference</text>
 <rect x="330" y="148" width="300" height="110" rx="12" fill="#fff" stroke="#2b6a8f" stroke-width="1.5"/>
 <g class="i" transform="translate(480.0 178) scale(.85)"><rect x="-11" y="-15" width="22" height="24" rx="6"/><path d="M-11-3H11M-6 14L-9 18M6 14L9 18"/><circle cx="-5" cy="3" r="1.5"/><circle cx="5" cy="3" r="1.5"/></g>
-<text x="480.0" y="220" class="n">Transport</text><text x="480.0" y="242" class="g">Rail: synthetic demo</text>
+<text x="480.0" y="220" class="n">Transport</text><text x="480.0" y="242" class="g">Rail: idea, no demo yet</text>
 <rect x="650" y="148" width="300" height="110" rx="12" fill="#fff" stroke="#d9dee3" stroke-width="1.5" stroke-dasharray="6 4"/>
 <g class="i" transform="translate(800.0 178) scale(.85)"><path d="M-16 10V-8H16V10M-16-8L-4 4M-4-8L8 4M8-8L16 0M-12 10V16M12 10V16"/></g>
 <text x="800.0" y="220" class="n">Infrastructure</text><text x="800.0" y="242" class="v">Research only</text>
