@@ -14,34 +14,49 @@
 
 **Logikos Nexus is a design for helping architects and engineers work out what a proposed change could break.**
 
-**Status:** Active, at design stage. This repository contains design notes, diagrams and synthetic examples. There’s no application to install or product for sale.
+**Status:** Active, at design stage. This repository contains design notes, diagrams and synthetic examples. There’s no application to install, no customers and no product for sale. See [Honest limits](#honest-limits).
 
-A team wants to remove a field from a payments API. The API still works. Does the job that matches payments to invoices still work too?
+**Who it's for:** architects, data and integration teams, and delivery leads. This is a design to discuss, not software to adopt.
+
+If a payments API loses a field, what quietly breaks? The API still works. Does the job that matches payments to invoices still work too?
 
 That’s where I’d start. In the [fictional bank scenario](examples/bank-scenario.md), the design links an interface to the applications and business processes that depend on it. A reviewer could follow each link back to the source and see what the team still needs to confirm.
 
 That’s **Architecture as Code** in this design. The relationships live in versioned records. A change to a contract can be compared with those records, and a diagram can show the result.
 
-[Walk through the proposed change](#where-id-start-nexus-discover) or [run the documentation checks](#checks).
+[Walk through the proposed change](#where-id-start-nexus-discover) or go to [Getting started](#getting-started), which includes the documentation checks.
 
 ## Contents
 
+- [Getting started](#getting-started)
 - [Who it's for](#who-its-for)
-- [What it looks like](#what-it-looks-like)
+- [The five product families](#the-five-product-families)
 - [The problems it goes after](#the-problems-it-goes-after)
 - [What it is not](#what-it-is-not)
 - [How the pieces fit](#how-the-pieces-fit)
 - [Where I'd start: Nexus Discover](#where-id-start-nexus-discover)
 - [How I work](#how-i-work)
 - [Honest limits](#honest-limits)
-- [Getting started](#getting-started)
 - [Examples](#examples)
-- [How it's checked](#how-its-checked)
 - [Checks](#checks)
 - [Talk to me](#talk-to-me)
 - [Contributing](#contributing)
 - [Security](#security)
 - [Licence](#licence)
+
+## Getting started
+
+There is no application code, deployment or production system, so there is nothing to install. Start by reading. [The five product families](#the-five-product-families) is the overview. [Where I'd start: Nexus Discover](#where-id-start-nexus-discover) covers the first planned offering.
+
+To check the repository locally, you need Git and Python 3.9 or later:
+
+```bash
+git clone https://github.com/marmigrace/logikos.git
+cd logikos
+python3 scripts/check.py
+```
+
+A passing run prints `OK` for the checker's own unit tests, then `Checked N files: 0 problem(s)`. The checker uses only the Python standard library and Git.
 
 ## Who it's for
 
@@ -49,7 +64,7 @@ That’s **Architecture as Code** in this design. The relationships live in vers
 - Data and integration teams who need a trustworthy list of interfaces and data flows.
 - Delivery leads who want every change tied to a reason, a design, evidence and a named approver.
 
-## What it looks like
+## The five product families
 
 The design groups the work into five product families. The aim is to let a team adopt only the capabilities it needs.
 
@@ -143,12 +158,12 @@ The design leaves room for AI to explain findings once the underlying checks hav
 
 There is one common core. Each industry adds a **pack**: its own terminology, obligations, reference patterns, workflows, templates and test scenarios. A pack is reviewed, versioned and contains data and rules only, with no executable code. Nexus doesn't fork into a separate product per industry.
 
-<p align="center"><img src="assets/nexus-industries.svg" alt="Nexus Core with industry extensions: banking and rail as synthetic reference scenarios, other sectors research only" width="900"></p>
+<p align="center"><img src="assets/nexus-industries.svg" alt="Nexus Core with industry extensions: banking as a synthetic reference scenario, rail as an idea with no demo yet, other sectors research only" width="900"></p>
 
 | Sector | Where it stands |
 |---|---|
 | Banking | Synthetic reference scenario (Logikos Bank) |
-| Rail | Small synthetic demo |
+| Rail | An idea. No demo yet |
 | Transport, infrastructure, telecoms, mining, utilities | Research and future possibilities. Not products |
 
 Nexus has no connection to operational or safety-critical systems, and packs can't add one.
@@ -186,32 +201,16 @@ I’d start with a command-line tool that produces a report a reviewer can check
 - I don't yet know how much demand there is, so conversations come first.
 - Azure is the first planned home, with other clouds in mind. Nothing is deployed.
 
-## Getting started
-
-There's no application code, deployment or production system, so start by reading. [What it looks like](#what-it-looks-like) covers the five product families. [Where I'd start: Nexus Discover](#where-id-start-nexus-discover) covers the first planned offering.
-
-To check the repository locally, you need Git and Python 3.9 or later:
-
-```bash
-git clone https://github.com/marmigrace/logikos.git
-cd logikos
-python3 scripts/check.py
-```
-
-A passing run prints `OK` for the checker's own unit tests, then `Checked N files: 0 problem(s)`. The checker uses only the Python standard library and Git.
-
 ## Examples
 
 - [A standards record](examples/standard-record.yaml): sanitised and illustrative. The format may change.
 - [A made-up Bank scenario](examples/bank-scenario.md): tracing what a payments API change would touch, using invented data.
 
-## How it's checked
+## Checks
 
 - The proposed product would check structured rules in code and identify decisions that need human judgement. The repository checks below cover the documentation.
 - Money and reconciliation results are meant to be judged by code against expected answers set independently.
 - Where an AI reviewed something, I note which one and what it can't tell me. That isn't independent assurance.
-
-## Checks
 
 `python3 scripts/check.py` checks that local links and image paths resolve, that SVG files are well-formed XML and that text files end with a newline. It also runs its own unit tests. CI runs the same command.
 
@@ -233,4 +232,4 @@ All rights reserved. See [LICENSE](LICENSE). You're welcome to read it and talk 
 
 ---
 
-<p align="center"><a href="https://github.com/marmigrace"><img src="assets/readme/avatar.png" height="120" alt="Marmi's avatar, a marker caricature"></a> <img src="assets/readme/obie-and-yuki.jpg" height="120" alt="Watercolour of Yuki, a cream long-haired dachshund with red speckles, and Obie, a black and tan long-haired dachshund, beside a code review with a pawprint stamp. AI-generated with Gemini."><br><sub>Built by <a href="https://github.com/marmigrace">Marmi</a>. Reviewed by Yuki and Obie, mostly for snacks. Dog illustration AI-generated with Gemini.</sub></p>
+<p align="center"><a href="https://github.com/marmigrace"><img src="assets/readme/avatar.png" height="120" alt="Marmi's avatar, a marker caricature"></a> <img src="assets/readme/obie-and-yuki.jpg" height="120" alt="Watercolour of Yuki, a cream long-haired dachshund with red speckles, and Obie, a black and tan long-haired dachshund, beside a code review with a pawprint stamp. AI-generated with Gemini."><br><sub>Built by <a href="https://github.com/marmigrace">Marmi</a>. Yuki (left) and Obie (right) are the design's only stakeholders so far and have raised no objections. Dog illustration AI-generated with Gemini.</sub></p>

@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-labelledby="t d">
 <title id="t">Logikos Nexus</title>
-<desc id="d">Logikos Nexus, a composable enterprise intelligence and engineering platform, made of five families: Hub (govern), AI (understand), Architect (design), Data (connect) and Platform (build).</desc>
+<desc id="d">Logikos Nexus, a design for working out what a proposed change could break, made of five families: Hub (govern), AI (understand), Architect (design), Data (connect) and Platform (build).</desc>
 <style>text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;text-anchor:middle;fill:#14202b}.n{font-size:17px;font-weight:600}.v{font-size:15px;fill:#5b6773}
 .i{fill:none;stroke:#14202b;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.c{fill:none;stroke:#8a97a3;stroke-width:1.5}</style>
 <rect width="960" height="330" rx="16" fill="#ffffff"/>
 <rect x="10" y="10" width="940" height="92" rx="12" fill="#f2f4f6"/>
 <text x="480" y="52" style="font-size:26px;font-weight:700">Logikos Nexus</text>
-<text x="480" y="82" class="v" style="font-size:16px">Composable enterprise intelligence and engineering platform</text>
+<text x="480" y="82" class="v" style="font-size:16px">A design for working out what a proposed change could break</text>
 <path class="c" d="M480 102V124M96.0 124H864.0M96.0 124V148M288.0 124V148M480.0 124V148M672.0 124V148M864.0 124V148"/>
 <rect x="10.0" y="148" width="172" height="118" rx="12" fill="#fff" stroke="#d9dee3" stroke-width="1.5"/>
 <g class="i" transform="translate(96.0 182)"><circle cx="0" cy="-14" r="5"/><circle cx="-12" cy="12" r="5"/><circle cx="12" cy="12" r="5"/><path d="M0-9V-1M0-1H-12V7M0-1H12V7"/></g>
@@ -23,4 +23,4 @@
 <rect x="778.0" y="148" width="172" height="118" rx="12" fill="#fff" stroke="#d9dee3" stroke-width="1.5"/>
 <g class="i" transform="translate(864.0 182)"><path d="M0-14L16-6L0 2L-16-6zM-16 2L0 10L16 2M-16 10L0 18L16 10"/></g>
 <text x="864.0" y="226" class="n">Platform</text><text x="864.0" y="250" class="v">Build</text>
-<path class="c" d="M10 284H950" stroke="#d9dee3"/><text x="480" y="314" style="font-size:16px;font-style:italic">Build what you need. Connect what you have. Transform with confidence.</text></svg>
+<path class="c" d="M10 284H950" stroke="#d9dee3"/><text x="480" y="314" style="font-size:16px;font-style:italic">Design stage. Nothing to install yet.</text></svg>
