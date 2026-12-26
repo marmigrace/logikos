@@ -29,6 +29,7 @@ That’s **Architecture as Code** in this design. The relationships live in vers
 ## Contents
 
 - [Getting started](#getting-started)
+- [Why I'm designing this](#why-im-designing-this)
 - [The five product families](#the-five-product-families)
 - [The problems it goes after](#the-problems-it-goes-after)
 - [What it is not](#what-it-is-not)
@@ -56,6 +57,14 @@ python3 scripts/check.py
 ```
 
 A passing run prints `OK` for the checker's own unit tests, then `Checked N files: 0 problem(s)`. The checker uses only the Python standard library and Git.
+
+## Why I'm designing this
+
+On a major rail project, one of my jobs had a wonderful name: schema marshal. When a message format was going to change, I worked with the other systems so nothing broke.
+
+No badge, no horse. Just a lot of asking "who else uses this field?" Logikos is my design for a tool that answers that question with evidence.
+
+**What it shows:** impact analysis, data contracts and architecture as code. It's a design, not a product.
 
 ## The five product families
 
